@@ -1,0 +1,7 @@
+{
+  "id": "local.shutdown",
+  "onClick": "true",
+  "text": "",
+  "tooltip": "Shut down now",
+  "type": "command"
+}

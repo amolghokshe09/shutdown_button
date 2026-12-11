@@ -1,0 +1,3 @@
+#!/bin/sh
+zenity --question --default-cancel --title='Shut down?' --text='Shut down this computer now? Unsaved work may be lost.' --ok-label='Shut down' --cancel-label='Cancel' || exit 0
+exec systemctl poweroff
